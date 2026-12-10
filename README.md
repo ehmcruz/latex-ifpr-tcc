@@ -1,4 +1,4 @@
-# Modelo Latex para os TCCs dos cursos na área de informática do IFPR Campus Paranavaí
+# Modelo Latex para os TCCs do curso de Engenharia de Software do IFPR Campus Paranavaí
 
 Modelo Latex a ser usado nos TCCs do curso de Engenharia de Software do Instituto Federal do Paraná (IFPR) - Campus Paranavaí.
 
