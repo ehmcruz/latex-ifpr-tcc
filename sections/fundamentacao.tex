@@ -1,0 +1,27 @@
+\chapter{Fundamentação Teórica}
+\label{cap:fundamentacao}
+
+\section{Formatação}
+
+A classe \texttt{infufrgs} herda da classe \texttt{report} do \LaTeX.  As
+margens, o espaçamento entre linhas, a numeração de páginas e os títulos de
+capítulos e seções são configurados automaticamente de acordo com as normas
+do Instituto.
+
+\subsection{Tabelas}
+
+Tabelas devem ter título acima do corpo e ser referenciadas no texto
+(Tabela~\ref{tab:exemplo}).
+
+\input{tables/table-example}
+
+\subsubsection{Citações longas}
+
+Citações com mais de três linhas devem ser destacadas em bloco, com recuo de
+4\,cm à esquerda:
+
+\begin{quote}
+  Esta é uma citação longa de exemplo.  O ambiente \texttt{quote} da classe
+  \texttt{infufrgs} aplica automaticamente o recuo, o tamanho de fonte e o
+  espaçamento simples exigidos pela norma.
+\end{quote}

@@ -222,7 +222,7 @@
   \def\planodoutoradospecificinfo{Plano de Curso para Doutorado}%
   \def\proptesespecificinfo{Proposta de Tese de Doutorado}%
   \def\tcname{Trabalho de Conclus\~{a}o}%
-  \def\cicTitulacaoEm{Ci{\^e}ncia da Computa{\c{c}}{\~a}o}%
+  \def\cicTitulacaoEm{Engenharia de Software}%
   \def\ecpTitulacaoEm{Engenharia da Computa{\c{c}}{\~a}o}%
   \def\tcspecificinfo{%
     Monografia apresentada como requisito
@@ -335,11 +335,11 @@
 %==============================================================================
 % Institutional name definitions (from iidefs.sty)
 %==============================================================================
-\def\ufrgs{Universidade Federal do Rio Grande do Sul}
-\def\ii{Instituto de Inform{\'a}tica}
+\def\ufrgs{Instituto Federal do Paran{\'a}}
+\def\ii{Campus Paranava{\'i}}
 \def\ppgc{Programa de P{\'o}s-Gradua{\c{c}}{\~a}o em Computa{\c{c}}{\~a}o}
 \def\pgmicro{Programa de P{\'o}s-Gradua{\c{c}}{\~a}o em Microeletr{\^o}nica}
-\def\cgcc{Curso de Ci{\^e}ncia da Computa{\c{c}}{\~a}o}
+\def\cgcc{Curso de Bacharelado em Engenharia de Software}
 \def\cgec{Curso de Engenharia de Computa{\c{c}}{\~a}o}
 \def\deptINA{Departamento de Inform{\'a}tica Aplicada}
 \def\deptINT{Departamento de Inform{\'a}tica Te{\'o}rica}
@@ -589,8 +589,8 @@
     \ClassWarning{infufrgs}{nominatalocal.def not found}}}
 \else
   % Reitoria
-  \providecommand{\nominataReit}{Prof\textsuperscript{a}.~Marcia Cristina Bernardes Barbosa}
-  \providecommand{\nominataReitname}{Reitora}
+  \providecommand{\nominataReit}{Prof.~Adriano Willian da Silva Viana Pereira}
+  \providecommand{\nominataReitname}{Reitor}
   \providecommand{\nominataPRCA}{Prof.~Pedro de Almeida Costa}
   \providecommand{\nominataPRCAname}{Vice-Reitor}
   % PROPG
@@ -600,8 +600,8 @@
   \providecommand{\nominataPRAG}{Prof\textsuperscript{a}.~N{\'a}dya Pesce da Silveira}
   \providecommand{\nominataPRAGname}{Pr{\'o}-Reitora de Gradua{\c{c}}{\~a}o}
   % Instituto de Informática
-  \providecommand{\nominataDir}{Prof.~Luciano Paschoal Gaspary}
-  \providecommand{\nominataDirname}{Diretor do Instituto de Inform{\'a}tica}
+  \providecommand{\nominataDir}{Profa.~Vanessa Guimarães Alves Olher}
+  \providecommand{\nominataDirname}{Diretora-geral do Campus Paranava{\'i}}
   % PPGC
   \providecommand{\nominataCoordPPGC}{Prof.~Gabriel Luca Nazar}
   \providecommand{\nominataCoordnamePPGC}{Coordenador do PPGC}
@@ -618,8 +618,8 @@
   \providecommand{\nominataChefeINT}{Prof\textsuperscript{a}.~Mariana Luderitz Kolberg Fernandes}
   \providecommand{\nominataChefeINTname}{Chefe do \deptINT}
   % CIC
-  \providecommand{\nominataCoordCIC}{Prof.~{\'A}lvaro Freitas Moreira}
-  \providecommand{\nominataCoordCICname}{Coordenador do Curso de Ci{\^e}ncia de Computa{\c{c}}{\~a}o}
+  \providecommand{\nominataCoordCIC}{Profa.~Evanise Araújo Caldas Ruiz}
+  \providecommand{\nominataCoordCICname}{Coordenadora do Curso de Engenharia de Software}
   % ECP
   \providecommand{\nominataCoordECP}{Prof.~Paulo Francisco Butzen}
   \providecommand{\nominataCoordECPname}{Coordenador do Curso de Engenharia de Computa{\c{c}}{\~a}o}
@@ -887,15 +887,15 @@
 
   \noindent\nominataReitname: \nominataReit
 
-  \noindent\nominataPRCAname: \nominataPRCA
+%  \noindent\nominataPRCAname: \nominataPRCA
 
-  \noindent\nominataPRAPGname: \nominataPRAPG
+%  \noindent\nominataPRAPGname: \nominataPRAPG
 
   \noindent\nominataDirname: \nominataDir
 
   \noindent\nominataCoordname: \nominataCoord
 
-  \noindent\nominataBibchefename: \nominataBibchefe
+%  \noindent\nominataBibchefename: \nominataBibchefe
 
   \setlinespacing
   \vspace{18.25mm}%
