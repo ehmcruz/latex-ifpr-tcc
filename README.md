@@ -7,8 +7,8 @@ Este projeto é um trabalho derivado do projeto [schnorr/infufrgs](https://githu
 ## Compilando o código
 
 ```sh
-pdflatex example
-bibtex   example
-pdflatex example
-pdflatex example
+pdflatex bes
+bibtex   bes
+pdflatex bes
+pdflatex bes
 ```
